@@ -1,0 +1,5 @@
+﻿  pcb_example.c
+C:\TSTS\Departments\Software\Junk Drawer\C Programs\DoublyLinkedList\DoublyLinkedList\pcb_example.c(174,23): warning C4047: 'function': 'int' differs in levels of indirection from 'process_control_block *'
+C:\TSTS\Departments\Software\Junk Drawer\C Programs\DoublyLinkedList\DoublyLinkedList\pcb_example.c(174,23): warning C4024: 'append': different types for formal and actual parameter 2
+C:\TSTS\Departments\Software\Junk Drawer\C Programs\DoublyLinkedList\DoublyLinkedList\pcb_example.c(233,18): warning C4133: 'function': incompatible types - from 'char *' to 'process_control_block *'
+  DoublyLinkedList.vcxproj -> C:\TSTS\Departments\Software\Junk Drawer\C Programs\DoublyLinkedList\x64\Debug\DoublyLinkedList.exe
